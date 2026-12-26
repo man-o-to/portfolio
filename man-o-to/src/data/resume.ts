@@ -26,13 +26,13 @@ export const resume: Resume = {
       title: 'AI Software Engineer, Innovation Team',
       org: 'Event Tickets Center',
       period: 'Jun 2025 — Present',
-      location: 'Denver, CO',
+      location: 'Miami, FL',
       description: [
         'Leading design of a self-serve conversational-AI platform (LiveKit, GCP) with PCI DSS-compliant native payments.',
         'In Q2 2026, architected a three-agent real-time voice AI system (Google ADK) with a custom event bus and observability stack.',
         'Expanded the AI call center from sales-only to full booking-lifecycle support across three specialized agents.',
         'In Aug 2026, built a Postgres-to-BigQuery archival pipeline that cleared a 27,000-conversation backlog with zero data loss.',
-        'Cut ongoing database costs by an estimated 8x by capping unbounded growth to a rolling 30-day retention window.',
+        'Stopped unbounded database growth with a rolling 30-day retention window.',
         'Shipped a production LangGraph voice sales agent handling live hotel bookings and payments via Twilio and Stripe.',
         'Built latency-critical background worker services and APIs in Go (Gin, Fiber) supporting the AI agent infrastructure.',
       ],
@@ -43,7 +43,7 @@ export const resume: Resume = {
       period: 'Nov 2022 — Jun 2025',
       location: 'Orlando, FL',
       description: [
-        'Developed and deployed marketing funnels integrating Zapier, Salesforce, OpenAI, and TikTok APIs, driving a 930% rise in interaction rates.',
+        'Developed and deployed marketing funnels integrating Zapier, Salesforce, OpenAI, and TikTok APIs.',
         'Built a Python scraper covering 5,000+ small businesses and an NLTK/OpenAI cold-email system, lifting open rates by 40%.',
         'In 2024, engineered custom behavioral tracking and analytics, driving a 22% lift in conversion and a 30% cut in manual processing.',
       ],
@@ -54,7 +54,7 @@ export const resume: Resume = {
       period: 'May 2020 — Nov 2022',
       location: 'Remote',
       description: [
-        'Redesigned UIs for 15+ e-commerce stores (Shopify, Etsy), lifting conversion rates 22% and cutting bounce rates 30%.',
+        'Redesigned UIs for 15+ e-commerce stores (Shopify, Etsy), lifting conversion rates about 20% and cutting bounce rates about 27%.',
         'Built front-end solutions in React, Vue, and Shopify Liquid; shipped a "Bundle & Save" feature that doubled a client\'s revenue in 3 months.',
       ],
     },

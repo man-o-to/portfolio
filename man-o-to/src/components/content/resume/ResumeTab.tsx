@@ -1,4 +1,3 @@
-import { Button } from '@/components/ui/button'
 import { Separator } from '@/components/ui/separator'
 import { resume, type ResumeEntry } from '@/data/resume'
 import { SectionHeading } from '../SectionHeading'
@@ -47,13 +46,6 @@ export function ResumeTab() {
     <div className="flex flex-col gap-6 py-6">
       <div className="flex items-center justify-between gap-4">
         <p className="max-w-prose leading-relaxed">{resume.summary}</p>
-        <Button
-          variant="link"
-          className="h-auto w-auto shrink-0 rounded-none p-0 text-xs tracking-widest text-foreground uppercase"
-          render={<a href="/resume.pdf" download />}
-        >
-          [Download]
-        </Button>
       </div>
 
       <div className="flex flex-col gap-6">
