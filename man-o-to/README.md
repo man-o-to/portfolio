@@ -10,7 +10,6 @@ A modern, interactive portfolio website built with React, TypeScript, and Vite. 
 - 📱 Fully responsive design
 - 🎯 Smooth scrolling navigation
 - 🔗 Social media integration
-- 📄 Resume download functionality
 
 ## Tech Stack
 

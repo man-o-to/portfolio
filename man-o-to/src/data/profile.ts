@@ -14,7 +14,7 @@ export const profile: Profile = {
   name: 'Lucca Francica',
   jobTitle: 'AI Software Engineer',
   email: 'luccafrancica7@gmail.com',
-  location: 'Orlando, FL',
+  location: 'Miami, FL',
   socials: {
     githubPersonal: 'https://github.com/man-o-to',
     githubWork: 'https://github.com/lucca-mrktr',

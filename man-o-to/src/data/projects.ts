@@ -23,18 +23,17 @@ export const projects: Project[] = [
     id: 'truffle-mcp',
     title: 'Truffle MCP',
     description:
-      "Model Context Protocol server exposing Truffle's finance data as agent tools across 13 domains — accounts, cash flow, direct trading via Alpaca, portfolio analytics, tax-lot computation, and report generation.",
+      "Model Context Protocol server exposing Truffle's finance data as agent tools across 13 domains — accounts, cash flow, paper trading via Alpaca, portfolio analytics, tax-lot computation, and report generation.",
     stack: {
       backend: ['Python', 'MCP', 'Alpaca API', 'pytest'],
     },
     date: '2026-08-02',
-    repoUrl: 'https://github.com/man-o-to/truffle-mcp',
   },
   {
     id: 'truffle',
     title: 'Truffle',
     description:
-      'Personal finance dashboard with a customizable drag-and-drop widget grid, live bank-account sync (Plaid), and Claude-powered insights.',
+      'Personal finance dashboard built with one other contributor, who made the drag-and-drop widget grid. My part: a Claude-powered insight agent whose proposed actions always need user approval, AI chat, Plaid bank and Alpaca brokerage integrations, Google sign-in, and encryption of tokens at rest.',
     stack: {
       frontend: ['React', 'Next.js'],
       backend: ['Prisma', 'NextAuth', 'Anthropic SDK'],
@@ -52,13 +51,12 @@ export const projects: Project[] = [
       backend: ['Firebase Auth'],
     },
     date: '2025-03-01',
-    repoUrl: 'https://github.com/man-o-to/Swipebox',
   },
   {
     id: 'morphe',
     title: 'Morphe',
     description:
-      "React design system forked from Pinterest's Gestalt and customized for Swipebox — retooled design tokens, branding, and component APIs while tracking upstream Gestalt releases; published as morphe, morphe-charts, and morphe-datepicker on npm.",
+      "Customized fork of Gestalt, Pinterest's open-source React design system, for Swipebox — new color tokens, a new default theme, and 15 redrawn icon pairs, while tracking upstream Gestalt releases; published on npm as @swipebox/morphe, @swipebox/morphe-charts, and @swipebox/morphe-datepicker.",
     stack: {
       frontend: ['React', 'TypeScript', 'Gestalt (Pinterest)', 'CSS'],
       infra: ['npm'],
